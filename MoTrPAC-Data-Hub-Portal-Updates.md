@@ -2,5 +2,5 @@
 
 ### New Feature
 
-* **QC Data Monitor** has now been migrated from ShinyApp.io to the MoTrPAC infrastructure. It will be supported and extended by the BIC going forward.
+* **QC Data Monitor** has now been migrated from ShinyApp.io to the MoTrPAC infrastructure. The BIC will continue to extend and provide ongoing support for this feature.
 
