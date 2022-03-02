@@ -1,3 +1,11 @@
+# March 2, 2022
+
+### Enhancement
+
+* As a default, the metabolomics and proteomics summary tables in the **QC Data Monitor** are sorted by **QC Date**, while the other tables are sorted by **CAS** temporarily.
+* Various shades of background color have been applied to cells with values greater than `0` in the **Issues** and **Raw Manifest** columns.
+* The [team page](https://motrpac-data.org/team) has been revised to reflect the addition of new members as well as the role changes of existing members.
+
 # February 24, 2022
 
 ### New Feature
