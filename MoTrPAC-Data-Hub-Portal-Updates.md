@@ -1,3 +1,9 @@
+# March 4, 2022
+
+### Enhancement
+
+* The QC summary reports of metabolomics, RNA-seq, and ATAC-seq have been revised and the **QC Data Monitor** now reflects the up-to-date QC samples in the summary tables.
+
 # March 2, 2022
 
 ### Enhancement
