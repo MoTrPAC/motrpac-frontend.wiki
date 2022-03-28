@@ -1,3 +1,9 @@
+# March 28, 2022
+
+### Feature Update
+
+* Data from older versions of internal releases are no longer available for download on the Data Hub portal, but available as part of the latest release (v2.0) which includes all the raw data and most updated results. The respective download links and command-line instructions have been removed from the **Releases** page.
+
 # March 4, 2022
 
 ### Enhancement
