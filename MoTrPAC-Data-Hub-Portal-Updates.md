@@ -1,5 +1,9 @@
 # March 30, 2022
 
+### Infrastructure
+
+* Currently with 2 endpoints, a new API service based on serverless architecture has been introduced to replace the prior container-based backend services used by new user registration and data download on the Data Hub portal.
+
 ### Enhancement
 
 * The citation has been updated to reflect the publication of the [HERITAGE Family Study](https://motrpac-data.org/related-studies/heritage-proteomics) paper.
