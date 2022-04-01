@@ -1,3 +1,9 @@
+# March 30, 2022
+
+### Enhancement
+
+* The citation has been updated to reflect the publication of the [HERITAGE Family Study](https://motrpac-data.org/related-studies/heritage-proteomics) paper.
+
 # March 28, 2022
 
 ### Feature Update
