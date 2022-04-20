@@ -1,3 +1,9 @@
+# April 20, 2022
+
+### Enhancement
+
+* The QC summary report of RNA-seq has been revised and the **QC Data Monitor** now reflects the up-to-date RNA-seq QC samples in the summary tables.
+
 # March 30, 2022
 
 ### Infrastructure
