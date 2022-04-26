@@ -1,3 +1,11 @@
+# April 23, 2022
+
+### New Feature
+
+* A preview version of the search feature is now available on the data hub portal. This preview currently only support the search of PASS1B-06 DEA data (excluding RRBS and ATAC-seq). The BIC will continue to extend and provide ongoing support for this feature.
+
+* A preview version of the graphical analysis reports also becomes available on the data hub portal. This feature can be accessed in the animal analysis section of the portal.
+
 # April 20, 2022
 
 ### Enhancement
