@@ -1,3 +1,19 @@
+# May 3, 2022
+
+### New Feature
+
+* A preview version of the data file browse/download feature, allowing the selection of smaller subset of files, is now available on the data hub portal. This preview currently only support the analysis and results files available in the PASS1B-06 rat data. The BIC will continue to extend and provide ongoing support for this feature.
+
+### Enhancement
+
+* A _tooltip-like_ pop-up description has been added to the p-value and adj p-value column headers in the timewise DEA data search results table.
+* Google Analytics is now implemented to track the search result download events.
+
+### Fixes
+* Fixed bug in rounding exponential numbers to 4 decimals in the DEA data search results (e.g. p-value, selection FDR).
+* Fixed bug in sorting DEA data search results table columns with numeric values (e.g. p-value, selection FDR).
+* Removed external links on feature IDs in the DEA data search results table because certain protein IDs (used as feature IDs) are not _valid_ protein IDs.
+
 # April 23, 2022
 
 ### New Feature
