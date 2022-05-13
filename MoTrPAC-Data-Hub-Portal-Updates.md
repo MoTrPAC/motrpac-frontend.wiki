@@ -1,3 +1,9 @@
+# May 10, 2022
+
+### New Feature
+
+* A preview version of the **Gene-Centric View** feature, allowing users to visualize time series trends via line plots with error bars, is now available on the data hub portal. This preview currently only support the DEA data available in the PASS1B-06 rat data. The BIC will continue to extend and provide ongoing support for this feature.
+
 # May 3, 2022
 
 ### New Feature
