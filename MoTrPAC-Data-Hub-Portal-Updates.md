@@ -1,8 +1,18 @@
+# May 12, 2022
+
+### Enhancement
+
+* The sample counts, including immunoassay, have now been updated for the PASS1B-06 rat data and accessible on the **Summary** page on data hub portal.
+
 # May 10, 2022
 
 ### New Feature
 
-* A preview version of the **Gene-Centric View** feature, allowing users to visualize time series trends via line plots with error bars, is now available on the data hub portal. This preview currently only support the DEA data available in the PASS1B-06 rat data. The BIC will continue to extend and provide ongoing support for this feature.
+* A preview version of the **Gene-Centric View** feature, allowing users to visualize time series trends via line plots with error bars, is now available on the data hub portal. This preview currently only support the **RNA-seq** and proteomics assays available in the PASS1B-06 DEA data. The BIC will continue to extend and provide ongoing support for this feature.
+
+### Enhancement
+
+* Both of the timewise and training DEA results of RRBS and ATAC-seq assays in PASS1B-06 have now been added to the searchable data on the portal. As a result, a number of frontend changes have also been implemented to support the additional and large amount of network-transferred data.
 
 # May 3, 2022
 
