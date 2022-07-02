@@ -1,3 +1,15 @@
+# June 29, 2022
+
+### New Feature
+
+* The data file browse/download backend service was completed and deployed to production. With this backend service, the data files selected by a given user can now be grouped and downloaded in a single zip file rather than being downloaded one file at a time. 
+
+# June 21, 2022
+
+### New Feature
+
+* The **QC Data Monitor** backend component - QC automation pipeline - was completed and deployed to production. The QC automation pipeline includes a database which will become the new data source of **QC Data Monitor** moving forward. UI changes to the **QC Data Monitor** will be introduced subsequently after further testing.
+
 # May 12, 2022
 
 ### Enhancement
