@@ -1,3 +1,18 @@
+# July 1, 2022
+
+### Enhancement
+
+* All API requests for Data Hub portal searches are now required to use access tokens to enhance the protection for the search backend.
+* The UIs and behaviors of the range filters (e.g. `logFC`, `p_value`) for portal search have been updated due to the updates in the search backend.
+* The response time has been significantly improved when user clicks on the download search results button.
+* A file size column has been added to the table UI on the **Browse Data** page.
+* The file download modal UI has been updated to support the single zip file download rather than the individual file downloads.
+* The response time has been significantly improved for the data to be initially fetched and rendered on the **Browse Data** page.
+
+### Fixes
+
+* Fixed bug in which clicking on the **QC Data Monitor** link panel on the main **Search** page returns no data being shown on the page.
+
 # June 29, 2022
 
 ### New Feature
