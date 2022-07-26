@@ -1,3 +1,10 @@
+# July 25, 2022
+
+### Enhancement
+
+* On the **Browse Data** page, previously when user selects on the checkbox in table header, only the rows on the current paginated page would be selected. Selecting the header checkbox now will select all rows in the table on all paginated pages. 
+* **Google Analytics** is now implemented to track all file download requests when users click on the **Download selected files** button on the **Browse Data** page.
+
 # July 1, 2022
 
 ### Enhancement
