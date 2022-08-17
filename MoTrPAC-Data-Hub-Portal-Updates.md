@@ -1,3 +1,16 @@
+# August 16, 2022
+
+### Enhancement
+
+* On the **Releases** page, all prior internally released data are no longer available to consortium users to download directly from the portal. A new notice has been added to the page to inform consortium users to visit the **Browse Data** page to access the most up-to-date PASS1B-06 data. 
+* On the **Browse Data** page, the page summary at the top has been enhanced to be more descriptive and to provide more context about the data. With the Phenotype filter being moved to its own Metadata filter group, an “info” icon has also been added to the **Category** filter group panel header for showing more information about the filters when the cursor hovers over it. Lastly, the Omics filter group panel has been moved above the Assay filter group panel.
+* On the landing page, the animation of the graphic associated Multi-Omics has been changed to a new animation supported by CSS-only in the attempt to reduce dependency on 3rd-party modules.
+
+### Fixes
+
+* On the **Browse Data** page, a prior implementation of enhancing the functionality of the header checkbox in the table introduced a bug, in which clicking the Next or Previous pagination buttons at the bottom does not change the displayed rows in the table. This has now been fixed.
+* In the **Gene-Centric View** of the animal analysis, the header checkbox in the table of search results is now disabled to prevent all rows from being selected in the table.
+
 # July 25, 2022
 
 ### Enhancement
