@@ -1,3 +1,9 @@
+# August 19, 2022
+
+### Fixes
+
+* On the **Search** page and in the **Gene-Centric View** of the animal analysis, previously when user selected multiple values of a given filter (e.g. "heart", "liver", and "lung" of **Tissue**), it would return no matches in the search results. Doing so now properly return the expected search results.
+
 # August 16, 2022
 
 ### Enhancement
