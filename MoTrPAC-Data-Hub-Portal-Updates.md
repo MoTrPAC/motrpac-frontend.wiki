@@ -1,3 +1,17 @@
+# September 30, 2022
+
+### Enhancement
+
+* The announcement banner on the landing page now highlights the MoTrPAC Landscape Preprint availability at bioRxiv.
+* The **Announcements** page now displays a new announcement item with regards to the MoTrPAC Landscape Preprint availability at bioRxiv.
+
+# September 23, 2022
+
+### Enhancement
+
+* The **QC Data Monitor** now displays real-time QC data by querying the Service API for all 6 omics/assays (e.g. metabolomics, proteomics, rna-seq, rrbs, atac-seq, and immunoassay), instead of sourcing from the embedded JSON files.
+* The **QC Data Monitor** now displays 2 new **Submit Date** and **QC Report** columns to the QC data tables (except for immunoassay). The rows in the tables are sorted by **Submit Date** as a default.
+
 # August 19, 2022
 
 ### Fixes
