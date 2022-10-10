@@ -2,8 +2,8 @@
 
 ### Enhancement
 
-* The announcement banner on the landing page now highlights the MoTrPAC Landscape Preprint availability at bioRxiv.
-* The **Announcements** page now displays a new announcement item with regards to the MoTrPAC Landscape Preprint availability at bioRxiv.
+* The announcement banner on the landing page now highlights the **MoTrPAC Landscape Preprint** availability at bioRxiv.
+* The **Announcements** page now displays a new announcement item with regards to the **MoTrPAC Landscape Preprint** availability at bioRxiv.
 
 # September 23, 2022
 
