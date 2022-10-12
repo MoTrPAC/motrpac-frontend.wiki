@@ -1,3 +1,10 @@
+# October 11, 2022
+
+### Fixes
+
+* Resolved an issue pertinent to the **Browse Data** page when selecting a **non-metabolomics** assay filter would result in a set of files with **merged** metabolomics data included.
+* On the **Sample Summary** page, the sample counts for the **PASS1A-06 RNA-seq** _testes_ and _ovaries_ tissues have now been corrected to 39 instead of 78.
+
 # September 30, 2022
 
 ### Enhancement
