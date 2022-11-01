@@ -1,3 +1,14 @@
+# October 31, 2022
+
+### Enhancement
+
+* Upon performing a top-level search (e.g. by gene symbol, protein id, or metabolite), certain search filters (e.g. tissue, assay) are now disabled if the returned search results contain no matches. This change applies to the DEA search and Gene-centric View pages.
+* A more helpful message is now displayed to users when certain combinations of selected search filters return no matches in the filtered results. This change applies to the DEA search, Gene-centric View, and Browse Data pages.
+
+### Fixes
+
+* Resolved an unintended UI behavior when user clicks on the radio buttons of either Gene or Protein ID after performing a top-level search. Now this click event resets top-level search results. This change applies to the DEA search page only.
+
 # October 28, 2022
 
 ### Enhancement
