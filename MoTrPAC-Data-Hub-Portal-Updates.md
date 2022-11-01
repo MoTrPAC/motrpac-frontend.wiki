@@ -1,3 +1,10 @@
+# October 28, 2022
+
+### Enhancement
+
+* On the **QC Data Monitor** page and under the main **Metabolomics** tab, there are now 2 sub-tabs: **Processed** and **Raw**, with **Processed** being the default sub-tab for **Metabolomics** QC data.
+* On the **QC Data Monitor** page and under the main **Proteomics** tab, there are now 3 sub-tabs: **Processed by BIC**, **Processed by CAS**, and **Raw**. The default sub-tab for **Proteomics** QC data is **Processed by BIC**.
+
 # October 11, 2022
 
 ### Fixes
