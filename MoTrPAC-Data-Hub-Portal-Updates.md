@@ -1,3 +1,12 @@
+# November 13, 2022
+
+### Enhancement
+
+* The consortium has been given early access to the PASS1A/1C 6-month data through the Data Hub portal.
+* On the **Browse Data** page, users now have the options to filter files by phases of either PASS1A-06 or PASS1B-06. The PASS1A-06 phase consists of both PASS1A and PASS1C data.
+* External links to **MoTrPAC Collab** (JupyterHub implementation) have been added to the navigation sidebar as well as the **Browse Data** page.
+* An external link to **CFDE** has been added to the **Useful Links** page.
+
 # October 31, 2022
 
 ### Enhancement
