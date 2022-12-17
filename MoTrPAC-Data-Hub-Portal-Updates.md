@@ -1,8 +1,15 @@
+# December 15, 2022
+
+### Feature Update
+
+* The updated PASS1A 6-month RRBS data have now been made available to the consortium. On the **Browse Data** page, when selecting the filters of _PASS1A-06_ and _RRBS_, a list of files matching the criteria are returned.
+* The merged PASS1A/1B/1C 6-month phenotype data tables have been updated due to the phenotype data updates received from DMAQC. As a result, both of the database and indexing were updated to ensure the newer versions of merged phenotype data tables and DMAQC-provided raw files to be accessible and downloadable in Data Hub portal.
+
 # December 8, 2022
 
 ### Fixes
 
-* PASS1A/1C ATAC-seq result file names were changed in GCP Storage. As a result, both of the database and indexing were updated to ensure the affected files to be accessible and downloadable in Data Hub portal.
+* PASS1A/1C 6-month ATAC-seq result file names were changed in GCP Storage. As a result, both of the database and indexing were updated to ensure the affected files to be accessible and downloadable in Data Hub portal.
 
 # November 13, 2022
 
