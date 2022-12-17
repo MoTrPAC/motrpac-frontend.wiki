@@ -1,3 +1,9 @@
+# December 8, 2022
+
+### Fixes
+
+* PASS1A/1C ATAC-seq result file names were changed in GCP Storage. As a result, both of the database and indexing were updated to ensure the affected files to be accessible and downloadable in Data Hub portal.
+
 # November 13, 2022
 
 ### Enhancement
