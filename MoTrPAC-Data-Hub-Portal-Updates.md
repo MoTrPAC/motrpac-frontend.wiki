@@ -1,3 +1,9 @@
+# January 27, 2023
+
+### Fixes
+
+* On the **QC Data Monitor** page, when selecting the sub-tabs of the **Phase** tab, users might have noticed that the tissue labels at the bottom of the "Tissue Submitted by CAS/Assay" grid include of instances of "undefined" labels (e.g. "T68 - undefined" or "T69 - undefined"). This UI issue has now been resolved.
+
 # December 15, 2022
 
 ### Feature Update
