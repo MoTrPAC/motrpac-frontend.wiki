@@ -1,3 +1,9 @@
+# February 10, 2023
+
+### Fixes
+
+* In the PASS1B-06 metabolomics DEA result tables, the `dataset` field contains all the expected assay codes while the `assay` field contains just the "metab" value across all rows. This behavior caused the incorrect metabolomics assay values being returned in search queries and affected the search result filtering for metabolomics assays on the **Search** page. This data issue has now been resolved in search indexing and the UIs.
+
 # January 27, 2023
 
 ### Fixes
