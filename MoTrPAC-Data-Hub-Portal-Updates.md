@@ -23,6 +23,14 @@
 * After scrolling down on a page, clicking on a different link in the top navbar would not load the new page at the top of the page in the browser window. This UI issue has now been resolved.
 * For consortium users who signed into the Data Hub portal, clicking on the **QC Data Monitor** link in the top navbar initially would not invoke QC data fetching. This UI issue has now been resolved.
 
+# May 3, 2023
+
+### New Feature
+
+* New version of the Data Hub portal with public access to PASS1B-06 data was released. This release includes a number of significant changes:
+    * DEA search, data file downloads, Gene-centric view, and landscape graphical clustering are now public accessible.
+    * Code Repositories, previously an external link to a  location on Github, is now a publicly accessible page listing numerous links to a variety of publicly accessible GitHub repositories pertinent to PASS1B-06 data pipelines, QC and analysis.
+
 # February 10, 2023
 
 ### Fixes
