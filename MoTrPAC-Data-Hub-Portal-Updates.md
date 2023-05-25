@@ -1,3 +1,17 @@
+# May 25, 2023
+
+### New Feature
+
+* The **Graphical Clustering** page has been updated to include the mitochondria-specific visualization results. While on the page, users can select to view either the landscape graphical analysis reports or the mitochondria-specific graphical analysis reports.
+
+### Enhancement
+
+* Google Analytics event tracking has been implemented to log the downloads of bundled PASS1B-06 datasets.
+
+### Fixes
+
+* For consortium users who signed into the Data Hub portal, clicking on the **QC Data Monitor** link in the top navbar initially would load the page as expected. If the user navigated away to other page(s) and clicked on the **QC Data Monitor** link again, the page would not load as expected. This UI issue has now been resolved.
+
 # February 10, 2023
 
 ### Fixes
