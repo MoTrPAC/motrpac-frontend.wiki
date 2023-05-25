@@ -12,6 +12,17 @@
 
 * For consortium users who signed into the Data Hub portal, clicking on the **QC Data Monitor** link in the top navbar initially would load the page as expected. If the user navigated away to other page(s) and clicked on the **QC Data Monitor** link again, the page would not load as expected. This UI issue has now been resolved.
 
+# May 11, 2023
+
+### New Feature
+
+* A new **Project Overview** page with collapsible sections has been added to the Data Hub portal. Users can access this page via the **Help** dropdown menu in the top navbar.
+
+### Fixes
+
+* After scrolling down on a page, clicking on a different link in the top navbar would not load the new page at the top of the page in the browser window. This UI issue has now been resolved.
+* For consortium users who signed into the Data Hub portal, clicking on the **QC Data Monitor** link in the top navbar initially would not invoke QC data fetching. This UI issue has now been resolved.
+
 # February 10, 2023
 
 ### Fixes
