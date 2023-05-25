@@ -23,6 +23,23 @@
 * After scrolling down on a page, clicking on a different link in the top navbar would not load the new page at the top of the page in the browser window. This UI issue has now been resolved.
 * For consortium users who signed into the Data Hub portal, clicking on the **QC Data Monitor** link in the top navbar initially would not invoke QC data fetching. This UI issue has now been resolved.
 
+# May 5, 2023
+
+### Enhancement
+
+* Hover tooltip UI is added to the Timewise and Training tabs of the result tables on the DEA search page.
+* Hover tooltip UI is added to the Timewise and training keywords in the page summary in the Gene-centric View.
+
+### Fixes
+
+* When a user triggers a search submit event at the top-level, all search filters are now reset so that previously selected filters are not persisted. This change applies to the DEA search and Gene-centric View.
+
+# May 4, 2023
+
+### Enhancement
+
+* New misc analysis resources bundle has been added to the downloadable PASS1B-06 bundle datasets.
+
 # May 3, 2023
 
 ### New Feature
@@ -41,6 +58,7 @@
     * Users can now access the external, publicly accessible `data-viz.motrpac-data.org` visualization tool via a link in the **Explore** dropdown menu in the top navbar.
 
 ### Enhancement
+
 * A downloadable Somalogic metadata file has been added to the **HERITAGE** related study page.
 
 # February 10, 2023
