@@ -29,7 +29,19 @@
 
 * New version of the Data Hub portal with public access to PASS1B-06 data was released. This release includes a number of significant changes:
     * DEA search, data file downloads, Gene-centric view, and landscape graphical clustering are now public accessible.
-    * Code Repositories, previously an external link to a  location on Github, is now a publicly accessible page listing numerous links to a variety of publicly accessible GitHub repositories pertinent to PASS1B-06 data pipelines, QC and analysis.
+    * Code Repositories, previously an external link to a location on Github, is now a publicly accessible page listing numerous links to a variety of publicly accessible GitHub repositories pertinent to PASS1B-06 data pipelines, QC and analysis.
+    * The support of Typeahead feature is now available to the Gene-centric View search, as well as the DEA search by gene/metabolite.
+    * Gene-centric View supports the search and time-series plots of multiple genes.
+    * DEA search supports the search of either multiple genes or multiple metabolites.
+    * Search filters are disabled if the returned search results do not include data matching the filters.
+    * **Vena Cava** is added to the tissue filter on the file downloads, DEA, Gene-centric View searches.
+    * A collection of selected bundle PASS1B-06 datasets has been made available on the file downloads page.
+    * For authenticated external users, they can now access the PASS1B-06 data sample summary, in addition to the limited PASS1A-06 data samples, upon their successful logins to the portal.
+    * Primary navigation bar has been relocated to the top of the page from the side.
+    * Users can now access the external, publicly accessible `data-viz.motrpac-data.org` visualization tool via a link in the **Explore** dropdown menu in the top navbar.
+
+### Enhancement
+* A downloadable Somalogic metadata file has been added to the **HERITAGE** related study page.
 
 # February 10, 2023
 
